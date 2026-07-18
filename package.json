@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "predeploy": "cp CNAME dist/",
+    "predeploy": "node -e \"require('fs').copyFileSync('CNAME', 'dist/CNAME')\"",
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
