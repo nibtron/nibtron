@@ -1,5 +1,5 @@
 <template>
-  <section class="py-24 bg-green-950 text-white px-6">
+  <section class="py-24 text-white px-6" style="background-color: #6e49d9;">
     <div class="max-w-4xl mx-auto text-center">
       <h2 class="font-ameda text-[48px] md:text-[64px] leading-tight mb-6">About me</h2>
       <p class="font-montserrat text-[18px] md:text-[20px] leading-relaxed">

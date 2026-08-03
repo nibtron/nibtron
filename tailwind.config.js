@@ -9,6 +9,13 @@ export default {
       },
       fontSize: {
         nav: '16px',
+      },
+      colors: {
+        brand: {
+          navy: '#0A192F',
+          purple: '#6E49D9',
+          paper: '#FDFBFB',
+        },
       }
     },
   },

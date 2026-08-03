@@ -1,14 +1,18 @@
 <template>
-  <footer class="bg-green-950 text-white py-10 px-8 md:px-16">
-    <div class="flex flex-col md:flex-row justify-between items-start gap-10">
+  <footer class="border-t border-brand-purple/15 bg-brand-paper px-8 py-10 text-brand-navy md:px-16">
+    <div class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-10 md:flex-row">
       <div>
-        <h3 class="font-serif text-2xl mb-2">Nibtron</h3>
-        <p class="text-sm">© 2026 Nibtron. All rights reserved.</p>
+        <BrandLogo class="mb-4 w-[150px]" />
+        <p class="text-sm text-brand-navy/70">© 2026 Nibtron. All rights reserved.</p>
       </div>
-      <div class="text-sm space-y-1">
-        <p class="font-semibold">EMAIL</p>
-        <p>hello@nibtron.com</p>
+      <div class="space-y-1 text-sm text-brand-navy/70">
+        <p class="font-semibold text-brand-navy">EMAIL</p>
+        <a class="transition-colors hover:text-brand-purple" href="mailto:hello@nibtron.com">hello@nibtron.com</a>
       </div>
     </div>
   </footer>
 </template>
+
+<script setup>
+import BrandLogo from '@/components/BrandLogo.vue'
+</script>

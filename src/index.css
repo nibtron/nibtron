@@ -13,7 +13,25 @@
 }
 
 @layer base {
+  :root {
+    color: #0a192f;
+    background: #fdfbfb;
+  }
+
   html {
     font-family: 'montserrat', sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-width: 320px;
+    margin: 0;
+    background: #fdfbfb;
+    color: #0a192f;
+  }
+
+  ::selection {
+    background: #6e49d9;
+    color: #fdfbfb;
   }
 }

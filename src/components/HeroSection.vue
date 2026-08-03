@@ -1,10 +1,10 @@
 <template>
-  <section class="min-h-[90vh] bg-green-950 text-white flex items-center justify-center px-6 py-24">
+  <section class="flex min-h-[82vh] items-center justify-center bg-brand-paper px-6 pb-24 pt-36 text-brand-navy">
     <div class="max-w-4xl text-center">
-      <h1 class="font-ameda text-[42px] sm:text-[64px] md:text-[90px] font-normal leading-tight mb-6">
+      <h1 class="mb-6 font-montserrat text-[40px] font-semibold leading-[1.05] tracking-[-0.04em] sm:text-[56px] md:text-[72px]">
         {{ title }}
       </h1>
-      <p class="font-montserrat text-[18px] sm:text-[20px] md:text-[24px] leading-relaxed">
+      <p class="font-montserrat text-[18px] font-medium leading-relaxed text-brand-navy/70 sm:text-[20px] md:text-[22px]">
         {{ subtitle }}
       </p>
     </div>
